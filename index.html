@@ -12,14 +12,16 @@
 
   <header class="top">
     <a href="#" class="logo" aria-label="ლუმოსი — მთავარი">
-      <svg class="logo-sun" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="9" /><g stroke-linecap="round"><path d="M20 3v5M20 32v5M3 20h5M32 20h5M8 8l3.5 3.5M28.5 28.5L32 32M8 32l3.5-3.5M28.5 11.5L32 8" /></g></svg>
+      <svg class="logo-sun" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="15" fill="none" stroke="#E8862A" stroke-width="6" /><circle cx="20" cy="20" r="9" fill="#F2C230" /></svg>
       <span>ლუმოსი</span>
     </a>
     <nav class="nav" aria-label="მთავარი მენიუ">
       <a href="#doors" data-en="Five doors">ხუთი კარი</a>
-      <a href="#paths" data-en="Paths">გზები და კურსები</a>
-      <a href="#week" data-en="Schedule">განრიგი და ფასები</a>
-      <a href="#first" data-en="First visit">პირველი ვიზიტი</a>
+      <a href="#paths" data-en="Courses">კურსები</a>
+      <a href="#week" data-en="Schedule">განრიგი</a>
+      <a href="#team" data-en="Teachers">მასწავლებლები</a>
+      <a href="#together" data-en="Retreats">რითრითები</a>
+      <a href="#first" data-en="Prices">ფასები</a>
       <a href="#contact" data-en="Contact">კონტაქტი</a>
     </nav>
     <div class="top-r">
@@ -36,7 +38,7 @@
     <section class="hero grid-bg">
       <div class="wrap hero-in">
         <div class="hero-txt">
-          <p class="eyebrow" data-anim data-en="A house of body-based practices · Tbilisi · 10 years">სხეულზე ორიენტირებული პრაქტიკების სახლი · თბილისი · 10 წელი</p>
+          <p class="eyebrow" data-anim data-en="A house of body-based practices · Godziashvili Park, Tbilisi · since 2016">სხეულზე ორიენტირებული პრაქტიკების სახლი · გოძიაშვილის პარკი · 2016-დან</p>
           <h1 class="display" data-lines>
             <span class="ln"><span data-en="You come in">შემოდიხარ,</span></span>
             <span class="ln"><span class="hl-or" data-en="because your back">რადგან ზურგი</span></span>
@@ -147,26 +149,54 @@
     <section class="week" id="week" aria-labelledby="week-h">
       <div class="wrap">
         <p class="sec-no">/ 06</p>
-        <h2 id="week-h" class="display-2" data-en="This week">ამ კვირაში</h2>
+        <h2 id="week-h" class="display-2" data-en="This season">ამ სეზონში</h2>
+        <p class="lead">მე-11 სეზონი: სექტემბრიდან 15 აგვისტომდე. იოგა ინდივიდუალური მიდგომით — ყოველდღე, 08:00-დან 21:00-მდე; დანარჩენი კლასები — ქვემოთ.</p>
         <div class="filters" role="group" aria-label="კარის მიხედვით ფილტრი"></div>
         <ul class="classes" aria-live="polite"></ul>
       </div>
     </section>
 
-    <!-- 08 FIRST STEP -->
-    <section class="first wrap" id="first" aria-labelledby="first-h">
+    <!-- 07 EVENTS -->
+    <section class="events wrap" id="events" aria-labelledby="events-h">
       <p class="sec-no">/ 07</p>
+      <h2 id="events-h" class="display-2" data-lines><span class="ln"><span data-en="Coming up in December">დეკემბერში ლუმოსში</span></span></h2>
+      <ul class="ev-list"></ul>
+    </section>
+
+    <!-- 08 TEAM -->
+    <section class="team" id="team" aria-labelledby="team-h">
+      <div class="wrap">
+        <p class="sec-no">/ 08</p>
+        <h2 id="team-h" class="display-2" data-lines><span class="ln"><span data-en="Who will meet you">ვინ დაგხვდება</span></span></h2>
+        <p class="lead" data-anim>ზოგი ლუმოსშია 2016 წლიდან, ზოგი ახლახან მოვიდა. გურუ არც ერთია — ყველა პრაქტიკოსია.</p>
+        <div class="team-grid"></div>
+      </div>
+    </section>
+
+    <!-- 09 TOGETHER -->
+    <section class="together" id="together" aria-labelledby="together-h">
+      <div class="wrap">
+        <p class="sec-no">/ 09</p>
+        <h2 id="together-h" class="display-2" data-lines><span class="ln"><span data-en="Out there we're doing great 🙃">აქეთ მაგრა ვართ 🙃</span></span></h2>
+        <p class="lead" data-anim>რითრითები ტყეში და ზღვასთან, ლაშქრობები, გუნდი და ფესტივალები. ლუმოსი სტუდიის კედლებს გარეთაც გრძელდება.</p>
+        <div class="mosaic"></div>
+      </div>
+    </section>
+
+    <!-- 10 FIRST STEP -->
+    <section class="first wrap" id="first" aria-labelledby="first-h">
+      <p class="sec-no">/ 10</p>
       <h2 id="first-h" class="display-2" data-lines><span class="ln"><span data-en="The first step is easy.">პირველი ნაბიჯი მარტივია.</span></span></h2>
       <p class="lead" data-anim>მოუქნელობა, უცოდინრობა და ეჭვი შესვლის პირობა არ არის.</p>
       <div class="first-grid">
         <div class="tile t-sun" data-anim><h3>მომზადება არ გჭირდება</h3><p>ფეხის თითებამდე ვერ წვდები? მშვენიერია — დამწყებთა კლასი სწორედ შენთვისაა.</p></div>
-        <div class="tile t-pink" data-anim><h3>საცდელი შესვლა</h3><p>მოკლე დასაწყისი სამთვიანი ვალდებულების ნაცვლად. ჯერ გასინჯე, მერე გადაწყვიტე. <b>[ფასი]</b></p></div>
+        <div class="tile t-pink" data-anim><h3>საცდელი შესვლა</h3><p>ჯერ გასინჯე, მერე გადაწყვიტე. რეგულარულ კლასებზე პირველი ვიზიტი <b>უფასოა</b>.</p></div>
         <div class="tile t-sage" data-anim><h3>„ერთად“</h3><p>ორი ადგილი ერთ ფასად. მოიყვანე მეგობარი — მარტო პირველად შემოსვლა ნებისმიერ პოზაზე რთულია.</p></div>
       </div>
       <ul class="prices" data-anim>
-        <li><b>30 ₾</b><span>ერთი კლასი</span></li>
-        <li><b>270 ₾</b><span>ულიმიტო თვე</span></li>
-        <li><b>−20%</b><span>სტუდენტებს, მოსწავლეებს, პენსიონერებს</span></li>
+        <li><b>0 ₾</b><span>პირველი საცდელი ვიზიტი</span></li>
+        <li><b>4 · 8 · 12 · 16</b><span>ვიზიტის აბონემენტი ან ულიმიტო თვე — [ფასი]</span></li>
+        <li><b>−20%</b><span>60+ ასაკის მოსწავლეებს, ყოველთვის</span></li>
       </ul>
     </section>
 
@@ -177,7 +207,7 @@
         <p class="lead" data-anim>სამი კითხვა — ძილზე, ტკივილზე და სტრესზე. ორ წუთში გეტყვით, საიდან დაიწყო.</p>
         <div class="hero-cta" data-anim>
           <a class="btn btn-ink" href="#need" data-en="Self-check — 2 min">თვითშემოწმება — 2 წუთი</a>
-          <a class="btn btn-line" href="#week" data-en="I'll just come — 30 ₾">უბრალოდ მოვალ — 30 ₾</a>
+          <a class="btn btn-line" href="#week" data-en="I'll just come — first visit free">უბრალოდ მოვალ — პირველად უფასოდ</a>
         </div>
         <svg id="fig-cta" aria-hidden="true"></svg>
       </div>
@@ -195,7 +225,7 @@
         <a href="tel:+995595620001">+995 595 62 00 01</a><br />
         <a class="mail" href="mailto:info4lumos@gmail.com">info4lumos@gmail.com</a>
       </address>
-      <p class="foot-links"><a href="https://www.instagram.com/lumosyogastudio/">Instagram</a> · <a href="https://www.facebook.com/lumos.ge">Facebook</a></p>
+      <p class="foot-links"><span>15 აგვისტო – 15 სექტემბერი: საზაფხულო შესვენება.</span><br /><a href="https://www.instagram.com/lumosyogastudio/">Instagram</a> · <a href="https://www.facebook.com/lumos.ge">Facebook</a></p>
       <p class="foot-note">ფასში შედის: ჩიტების ხმა პარკიდან.</p>
     </div>
   </footer>
