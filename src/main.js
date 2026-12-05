@@ -184,7 +184,7 @@ const ctaFig = createFigure($('#fig-cta'), { mat: '#1C1B19', sun: '#FFFBF2' });
 ctaFig.pose('tree');
 if (!reduce) {
   const s = { p: 0 };
-  gsap.to(s, { p: 1, duration: 16, ease: 'none', repeat: -1, onUpdate: () => ctaFig.play(['tree', 'warrior', 'salute', 'mountain', 'tree'], s.p, 0.45) });
+  gsap.to(s, { p: 1, duration: 16, ease: 'none', repeat: -1, onUpdate: () => ctaFig.play(['tree', 'warrior', 'triangle', 'salute', 'mountain', 'tree'], s.p, 0.45) });
 }
 
 /* ---------- KA / EN ---------- */
